@@ -4,7 +4,7 @@ A Game Boy Advance game set inside a computer. You are **Clanker**, a small robo
 
 ## Download
 
-Grab the newest ROM from the **Releases** page and run it in any GBA emulator (VisualBoyAdvance, mGBA, My Boy!, etc.).
+Download the ROM here: https://g4m3r-official.github.io/clankemon-ai-red/ (never expires) and run it in any GBA emulator (VisualBoyAdvance, mGBA, My Boy!, etc.).
 
 ## Features
 
